@@ -2,7 +2,7 @@
 
 [README](README.md) / [所持本](owned.md) / [追跡対象](tracked.md)
 
-更新日：2026-11-26  
+更新日：2026-12-03  
 発売済み・未所持巻と発売予定日が確認できた巻を掲載。次巻の発売日が未確認の作品は[追跡対象リスト](tracked.md)で確認。購入可能は発売済み・未所持を示し、店舗在庫は原則未確認。発売予定日は変更される場合あり。
 
 ## 購入可能（発売済み・未所持）
@@ -13,27 +13,27 @@
 - **ありす、宇宙までも 7巻**：2026-06-30発売  
   ISBN：[9784098640294](https://www.shoten.co.jp/rel/searchbook/stock.asp?isbn=9784098640294)  
   [小学館の書誌情報](https://shogakukan-comic.jp/book?isbn=9784098640294)（確認：2026-11-05）
+- **ありす、宇宙までも 8巻**：2026-11-30発売  
+  ISBN：[9784098641680](https://www.shoten.co.jp/rel/searchbook/stock.asp?isbn=9784098641680)  
+  [小学館の8巻紙版書誌](https://shogakukan-comic.jp/book?isbn=9784098641680)・[ネオウィングの紙版販売ページ](https://www.neowing.co.jp/product/NEOBK-3256986)で紙版の販売を確認（確認：2026-12-03）
 
 ## 発売予定
 
-- **2026-11-30**：ありす、宇宙までも 8巻  
-  ISBN：[9784098641680](https://www.shoten.co.jp/rel/searchbook/stock.asp?isbn=9784098641680)  
-  [小学館の8巻書誌情報](https://shogakukan-comic.jp/book?isbn=9784098641680)本文で発売予定日・ISBNを確認（確認：2026-11-05）
 - **2026-12-04**：幼稚園WARS 19巻  
   ISBN：[9784088852768](https://www.shoten.co.jp/rel/searchbook/stock.asp?isbn=9784088852768)  
-  [丸善ジュンク堂の紙版書誌](https://www.maruzenjunkudo.co.jp/products/9784088852768)で12/4予定とISBNを再確認。紙版ISBNは出版社公式未確認（確認：2026-11-26）
+  [少年ジャンプ＋の19巻告知](https://shonenjumpplus.com/episode/9253191257737707704)・[丸善ジュンク堂の紙版書誌](https://www.maruzenjunkudo.co.jp/products/9784088852768)で12/4・紙版ISBNを照合。紙版ISBNは出版社公式未確認（確認：2026-12-03）
 - **2026-12-04**：ルリドラゴン 6巻  
   ISBN：[9784088850955](https://www.shoten.co.jp/rel/searchbook/stock.asp?isbn=9784088850955)  
-  [少年ジャンプのコミックス一覧](https://sp.shonenjump.com/j/rensai/_list/ruri/)本文で12/4予定と紙版購入リンクのISBNを確認。[丸善書誌](https://www.maruzenjunkudo.co.jp/products/9784088850955)本文でも日付・ISBNを照合（確認：2026-11-05。集英社商品本文は取得不可）
+  [少年ジャンプのコミックス一覧](https://sp.shonenjump.com/j/rensai/_list/ruri/)・[丸善ジュンク堂の紙版書誌](https://www.maruzenjunkudo.co.jp/products/9784088850955)で12/4・紙版ISBNを照合。集英社の商品本文は未確認（確認：2026-12-03）
 - **2026-12-04**：ゆーあーすらっがー 2巻  
   ISBN：[9784065461396](https://www.shoten.co.jp/rel/searchbook/stock.asp?isbn=9784065461396)  
-  [丸善予約書誌](https://www.maruzenjunkudo.co.jp/products/9784065461396)本文で著者・漫画2巻・発売予定日・ISBNを確認。出版社公式未確認（確認：2026-11-12）
+  [丸善ジュンク堂の2巻紙版書誌](https://www.maruzenjunkudo.co.jp/products/9784065461396)本文で12/4・紙版ISBNを確認。出版社の紙版書誌本文は未確認（確認：2026-12-03）
 - **2026-12-07**：不死王の息子（漫画版）2巻  
   ISBN：[9784049723809](https://www.shoten.co.jp/rel/searchbook/stock.asp?isbn=9784049723809)  
   [KADOKAWAの2巻紙版書誌](https://www.kadokawa.co.jp/product/322609000490/)本文で漫画・発売予定日・ISBNを確認（確認：2026-11-05）
 - **2026-12-07**：凶乱令嬢ニア・リストン 病弱令嬢に転生した神殺しの武人の華麗なる無双録（漫画版）10巻  
   ISBN：[9784301009344](https://www.shoten.co.jp/rel/searchbook/stock.asp?isbn=9784301009344)  
-  [スクウェア・エニックスの発売予定](https://magazine.jp.square-enix.com/top/calendar/)で古代甲の漫画10巻・12/7予定を確認。ISBNは[楽天の紙書誌](https://books.rakuten.co.jp/rb/18852444/)で確認（確認：2026-11-26）
+  [スクウェア・エニックスの10巻紙版書誌](https://magazine.jp.square-enix.com/top/comics/detail/9784301009344/)本文で古代甲の漫画10巻・12/7・紙版ISBNを確認（確認：2026-12-03）
 - **2026-12-10**：本好きの下剋上 第四部「貴族院の図書館を救いたい！」13巻（漫画版）  
   ISBN：[9784868542186](https://www.shoten.co.jp/rel/searchbook/stock.asp?isbn=9784868542186)  
   [TOブックスの書誌情報](https://www.tobooks.jp/contents/22965)（公式本文確認：2026-11-05）  
@@ -43,7 +43,7 @@
   [小学館の5巻紙版書誌](https://shogakukan-comic.jp/book?isbn=9784098548934)本文で12/11発売予定とISBNを確認（確認：2026-11-26）
 - **2026-12-17**：尾守つみきと奇日常。12巻  
   ISBN：[9784098550289](https://www.shoten.co.jp/rel/searchbook/stock.asp?isbn=9784098550289)  
-  [少年サンデー公式発売予定](https://websunday.net/comics-list-nextmonth/)で12/17（首都圏基準）を確認。ISBNは[楽天の紙書誌](https://books.rakuten.co.jp/rb/18885078/)で確認（確認：2026-11-26）
+  [小学館の12巻紙版書誌](https://shogakukan-comic.jp/book?isbn=9784098550289)本文で12/17・紙版ISBNを確認（確認：2026-12-03）
 - **2026-12-22**：出禁のモグラ 14巻（通常版）  
   ISBN：[9784065461747](https://www.shoten.co.jp/rel/searchbook/stock.asp?isbn=9784065461747)  
   [紀伊國屋書誌](https://www.kinokuniya.co.jp/f/dsg-01-9784065461747)・[楽天予約書誌](https://books.rakuten.co.jp/rb/18902388/)で照合。出版社公式未確認（確認：2026-11-19）
@@ -64,3 +64,5 @@
 2026-11-19：新規追加分を含め、ISBNの表示文字列と在庫検索URLの一致を検証。『出禁のモグラ』14巻の在庫検索ページは取得できず、店舗在庫は未確認。
 
 2026-11-26：全ISBNの表示文字列と指定の在庫検索URLの一致を検証。新規追加の在庫検索ページは取得できず、店舗在庫は未確認。
+
+2026-12-03：全ISBNの表示文字列と指定の在庫検索URLの一致を検証。店舗在庫は未確認。
