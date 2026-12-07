@@ -2,7 +2,7 @@
 
 [README](README.md) / [所持本](owned.md) / [追跡対象](tracked.md)
 
-更新日：2026-12-03  
+更新日：2026-12-07  
 発売済み・未所持巻と発売予定日が確認できた巻を掲載。次巻の発売日が未確認の作品は[追跡対象リスト](tracked.md)で確認。購入可能は発売済み・未所持を示し、店舗在庫は原則未確認。発売予定日は変更される場合あり。
 
 ## 購入可能（発売済み・未所持）
@@ -19,15 +19,6 @@
 
 ## 発売予定
 
-- **2026-12-04**：幼稚園WARS 19巻  
-  ISBN：[9784088852768](https://www.shoten.co.jp/rel/searchbook/stock.asp?isbn=9784088852768)  
-  [少年ジャンプ＋の19巻告知](https://shonenjumpplus.com/episode/9253191257737707704)・[丸善ジュンク堂の紙版書誌](https://www.maruzenjunkudo.co.jp/products/9784088852768)で12/4・紙版ISBNを照合。紙版ISBNは出版社公式未確認（確認：2026-12-03）
-- **2026-12-04**：ルリドラゴン 6巻  
-  ISBN：[9784088850955](https://www.shoten.co.jp/rel/searchbook/stock.asp?isbn=9784088850955)  
-  [少年ジャンプのコミックス一覧](https://sp.shonenjump.com/j/rensai/_list/ruri/)・[丸善ジュンク堂の紙版書誌](https://www.maruzenjunkudo.co.jp/products/9784088850955)で12/4・紙版ISBNを照合。集英社の商品本文は未確認（確認：2026-12-03）
-- **2026-12-04**：ゆーあーすらっがー 2巻  
-  ISBN：[9784065461396](https://www.shoten.co.jp/rel/searchbook/stock.asp?isbn=9784065461396)  
-  [丸善ジュンク堂の2巻紙版書誌](https://www.maruzenjunkudo.co.jp/products/9784065461396)本文で12/4・紙版ISBNを確認。出版社の紙版書誌本文は未確認（確認：2026-12-03）
 - **2026-12-07**：不死王の息子（漫画版）2巻  
   ISBN：[9784049723809](https://www.shoten.co.jp/rel/searchbook/stock.asp?isbn=9784049723809)  
   [KADOKAWAの2巻紙版書誌](https://www.kadokawa.co.jp/product/322609000490/)本文で漫画・発売予定日・ISBNを確認（確認：2026-11-05）
