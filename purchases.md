@@ -19,9 +19,6 @@
 
 ## 発売予定
 
-- **2026-12-07**：不死王の息子（漫画版）2巻  
-  ISBN：[9784049723809](https://www.shoten.co.jp/rel/searchbook/stock.asp?isbn=9784049723809)  
-  [KADOKAWAの2巻紙版書誌](https://www.kadokawa.co.jp/product/322609000490/)本文で漫画・発売予定日・ISBNを確認（確認：2026-11-05）
 - **2026-12-07**：凶乱令嬢ニア・リストン 病弱令嬢に転生した神殺しの武人の華麗なる無双録（漫画版）10巻  
   ISBN：[9784301009344](https://www.shoten.co.jp/rel/searchbook/stock.asp?isbn=9784301009344)  
   [スクウェア・エニックスの10巻紙版書誌](https://magazine.jp.square-enix.com/top/comics/detail/9784301009344/)本文で古代甲の漫画10巻・12/7・紙版ISBNを確認（確認：2026-12-03）
