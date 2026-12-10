@@ -2,7 +2,7 @@
 
 [README](README.md) / [所持本](owned.md) / [追跡対象](tracked.md)
 
-更新日：2026-12-07  
+更新日：2026-12-10  
 発売済み・未所持巻と発売予定日が確認できた巻を掲載。次巻の発売日が未確認の作品は[追跡対象リスト](tracked.md)で確認。購入可能は発売済み・未所持を示し、店舗在庫は原則未確認。発売予定日は変更される場合あり。
 
 ## 購入可能（発売済み・未所持）
@@ -17,15 +17,16 @@
   ISBN：[9784098641680](https://www.shoten.co.jp/rel/searchbook/stock.asp?isbn=9784098641680)  
   [小学館の8巻紙版書誌](https://shogakukan-comic.jp/book?isbn=9784098641680)・[ネオウィングの紙版販売ページ](https://www.neowing.co.jp/product/NEOBK-3256986)で紙版の販売を確認（確認：2026-12-03）
 
+- **凶乱令嬢ニア・リストン 病弱令嬢に転生した神殺しの武人の華麗なる無双録（漫画版）10巻**：2026-12-07発売  
+  ISBN：[9784301009344](https://www.shoten.co.jp/rel/searchbook/stock.asp?isbn=9784301009344)  
+  [スクウェア・エニックスの紙版書誌](https://magazine.jp.square-enix.com/top/comics/detail/9784301009344/)・[ネオウィングの紙版販売ページ](https://www.neowing.co.jp/product/NEOBK-3264989)で発売と紙版を確認（確認：2026-12-10）
+- **本好きの下剋上 第四部「貴族院の図書館を救いたい！」13巻（漫画版）**：2026-12-10発売  
+  ISBN：[9784868542186](https://www.shoten.co.jp/rel/searchbook/stock.asp?isbn=9784868542186)  
+  [TOブックスの紙版書誌](https://www.tobooks.jp/contents/22965)・[TOブックスの発売開始発表](https://animebox.jp/504041/)で確認（確認：2026-12-10）  
+  チラシの「12/15」は誤記。出版社の[2026-10-01付訂正](https://www.tobooks.jp/new-releases/243)により「12/10」を採用
+
 ## 発売予定
 
-- **2026-12-07**：凶乱令嬢ニア・リストン 病弱令嬢に転生した神殺しの武人の華麗なる無双録（漫画版）10巻  
-  ISBN：[9784301009344](https://www.shoten.co.jp/rel/searchbook/stock.asp?isbn=9784301009344)  
-  [スクウェア・エニックスの10巻紙版書誌](https://magazine.jp.square-enix.com/top/comics/detail/9784301009344/)本文で古代甲の漫画10巻・12/7・紙版ISBNを確認（確認：2026-12-03）
-- **2026-12-10**：本好きの下剋上 第四部「貴族院の図書館を救いたい！」13巻（漫画版）  
-  ISBN：[9784868542186](https://www.shoten.co.jp/rel/searchbook/stock.asp?isbn=9784868542186)  
-  [TOブックスの書誌情報](https://www.tobooks.jp/contents/22965)（公式本文確認：2026-11-05）  
-  チラシの「12/15」は誤記。出版社の[2026-10-01付訂正](https://www.tobooks.jp/new-releases/243)により「12/10」を採用
 - **2026-12-11**：ミハルの戦場 5巻  
   ISBN：[9784098548934](https://www.shoten.co.jp/rel/searchbook/stock.asp?isbn=9784098548934)  
   [小学館の5巻紙版書誌](https://shogakukan-comic.jp/book?isbn=9784098548934)本文で12/11発売予定とISBNを確認（確認：2026-11-26）
@@ -43,6 +44,10 @@
   ISBN：[9784107730213](https://www.shoten.co.jp/rel/searchbook/stock.asp?isbn=9784107730213)  
   [新潮社の紙版書誌](https://www.shinchosha.co.jp/book/773021)・[予約開始と書店特典の告知](https://prtimes.jp/main/html/rd/p/000003414.000047877.html)。11/24予約開始、2027/2/9発売予定（確認：2026-11-26）
 
+- **2027-02-25**：薬屋のひとりごと 18巻（ビッグガンガン版）  
+  ISBN：[9784301010937](https://www.shoten.co.jp/rel/searchbook/stock.asp?isbn=9784301010937)  
+  [楽天ブックスの紙版予約書誌](https://books.rakuten.co.jp/rb/18933861/?l-id=search-c-item-text-09)・[ヨドバシの紙版予約書誌](https://www.yodobashi.com/product/100000009004323415/)本文で、ねこクラゲ作画の18巻・発売予定日・ISBNを照合。出版社公式未確認（確認：2026-12-10）
+
 2026-11-12に全35追跡作品を再調査。出版社本文を優先し、書店書誌本文のみで確認できた予定は出版社公式未確認と明記。取得できない情報の前回確認日と今回の照合・制約は[追跡対象リスト](tracked.md)に保持。未確認の次巻情報は同リストで管理する。
 
 在庫リンク確認：2026-11-05（更新前17件）。17件中12件は対象の書誌ページを確認。不死王の息子2巻、本好き第四部13巻、ミハルの戦場5巻、尾守つみき12巻、リビルドワールド17巻は検索画面へ転送された。各ISBNは上記の出版社・書店書誌で照合済みで、指定のリンク形式を維持している。店舗別在庫の有無は未確認。
@@ -54,3 +59,5 @@
 2026-11-26：全ISBNの表示文字列と指定の在庫検索URLの一致を検証。新規追加の在庫検索ページは取得できず、店舗在庫は未確認。
 
 2026-12-03：全ISBNの表示文字列と指定の在庫検索URLの一致を検証。店舗在庫は未確認。
+
+2026-12-10：全ISBNの表示文字列と指定の在庫検索URLの一致を検証。店舗在庫は未確認。
