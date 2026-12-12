@@ -2,7 +2,7 @@
 
 [README](README.md) / [所持本](owned.md) / [追跡対象](tracked.md)
 
-更新日：2026-12-10  
+更新日：2026-12-12  
 発売済み・未所持巻と発売予定日が確認できた巻を掲載。次巻の発売日が未確認の作品は[追跡対象リスト](tracked.md)で確認。購入可能は発売済み・未所持を示し、店舗在庫は原則未確認。発売予定日は変更される場合あり。
 
 ## 購入可能（発売済み・未所持）
@@ -16,14 +16,6 @@
 - **ありす、宇宙までも 8巻**：2026-11-30発売  
   ISBN：[9784098641680](https://www.shoten.co.jp/rel/searchbook/stock.asp?isbn=9784098641680)  
   [小学館の8巻紙版書誌](https://shogakukan-comic.jp/book?isbn=9784098641680)・[ネオウィングの紙版販売ページ](https://www.neowing.co.jp/product/NEOBK-3256986)で紙版の販売を確認（確認：2026-12-03）
-
-- **凶乱令嬢ニア・リストン 病弱令嬢に転生した神殺しの武人の華麗なる無双録（漫画版）10巻**：2026-12-07発売  
-  ISBN：[9784301009344](https://www.shoten.co.jp/rel/searchbook/stock.asp?isbn=9784301009344)  
-  [スクウェア・エニックスの紙版書誌](https://magazine.jp.square-enix.com/top/comics/detail/9784301009344/)・[ネオウィングの紙版販売ページ](https://www.neowing.co.jp/product/NEOBK-3264989)で発売と紙版を確認（確認：2026-12-10）
-- **本好きの下剋上 第四部「貴族院の図書館を救いたい！」13巻（漫画版）**：2026-12-10発売  
-  ISBN：[9784868542186](https://www.shoten.co.jp/rel/searchbook/stock.asp?isbn=9784868542186)  
-  [TOブックスの紙版書誌](https://www.tobooks.jp/contents/22965)・[TOブックスの発売開始発表](https://animebox.jp/504041/)で確認（確認：2026-12-10）  
-  チラシの「12/15」は誤記。出版社の[2026-10-01付訂正](https://www.tobooks.jp/new-releases/243)により「12/10」を採用
 
 ## 発売予定
 
