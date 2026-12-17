@@ -2,7 +2,7 @@
 
 [README](README.md) / [所持本](owned.md) / [追跡対象](tracked.md)
 
-更新日：2026-12-15  
+更新日：2026-12-17  
 発売済み・未所持巻と発売予定日が確認できた巻を掲載。次巻の発売日が未確認の作品は[追跡対象リスト](tracked.md)で確認。購入可能は発売済み・未所持を示し、店舗在庫は原則未確認。発売予定日は変更される場合あり。
 
 ## 購入可能（発売済み・未所持）
@@ -16,12 +16,12 @@
 - **ありす、宇宙までも 8巻**：2026-11-30発売  
   ISBN：[9784098641680](https://www.shoten.co.jp/rel/searchbook/stock.asp?isbn=9784098641680)  
   [小学館の8巻紙版書誌](https://shogakukan-comic.jp/book?isbn=9784098641680)・[ネオウィングの紙版販売ページ](https://www.neowing.co.jp/product/NEOBK-3256986)で紙版の販売を確認（確認：2026-12-03）
+- **尾守つみきと奇日常。12巻**：2026-12-17発売  
+  ISBN：[9784098550289](https://www.shoten.co.jp/rel/searchbook/stock.asp?isbn=9784098550289)  
+  [小学館の12巻紙版書誌](https://shogakukan-comic.jp/book?isbn=9784098550289)と[少年サンデー編集部の発売告知](https://x.com/shonen_sunday/status/2133219347753566431)で発売を確認（確認：2026-12-17）
 
 ## 発売予定
 
-- **2026-12-17**：尾守つみきと奇日常。12巻  
-  ISBN：[9784098550289](https://www.shoten.co.jp/rel/searchbook/stock.asp?isbn=9784098550289)  
-  [小学館の12巻紙版書誌](https://shogakukan-comic.jp/book?isbn=9784098550289)本文で12/17・紙版ISBNを確認（確認：2026-12-03）
 - **2026-12-22**：出禁のモグラ 14巻（通常版）  
   ISBN：[9784065461747](https://www.shoten.co.jp/rel/searchbook/stock.asp?isbn=9784065461747)  
   [紀伊國屋書誌](https://www.kinokuniya.co.jp/f/dsg-01-9784065461747)・[楽天予約書誌](https://books.rakuten.co.jp/rb/18902388/)で照合。出版社公式未確認（確認：2026-11-19）
